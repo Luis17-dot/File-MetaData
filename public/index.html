@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>API Project: File Metadata Microservice</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>API Project: File Metadata Microservice</h1>
+
+      <h2>Usage:</h2>
+
+      <!-- Prominent instruction similar to the provided image -->
+      <div class="upload-instruction">Please Upload a File ...</div>
+
+      <!-- Upload box -->
+      <div class="upload-box">
+        <form
+          id="file-form"
+          action="/api/fileanalyse"
+          method="post"
+          enctype="multipart/form-data"
+        >
+          <div class="file-row">
+            <input type="file" id="upfile" name="upfile" />
+          </div>
+          <div class="submit-row">
+            <button type="submit">Upload</button>
+          </div>
+        </form>
+      </div>
+
+      <h2>Example Output:</h2>
+      <p>
+        <code>{"name":"file.txt", "type":"text/plain", "size":14}</code>
+      </p>
+
+      <div class="footer">
+        <p>By <a href="https://www.freecodecamp.org">freeCodeCamp.org</a></p>
+      </div>
+    </div>
+  </body>
+</html>
